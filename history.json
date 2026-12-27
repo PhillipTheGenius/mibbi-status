@@ -1,47 +1,6 @@
 [
   {
     "version": 1,
-    "checkedAt": "2026-11-11T01:52:53.042Z",
-    "checks": [
-      {
-        "id": "website",
-        "label": "Public website",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 447
-      },
-      {
-        "id": "signin",
-        "label": "Sign-in page",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 355
-      },
-      {
-        "id": "help",
-        "label": "Help centre",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 319
-      },
-      {
-        "id": "security",
-        "label": "Security information",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 388
-      },
-      {
-        "id": "project-guard",
-        "label": "Signed-out project access check",
-        "ok": true,
-        "httpStatus": 401,
-        "durationMs": 838
-      }
-    ]
-  },
-  {
-    "version": 1,
     "checkedAt": "2026-11-11T08:46:03.735Z",
     "checks": [
       {
@@ -5900,6 +5859,47 @@
         "ok": true,
         "httpStatus": 401,
         "durationMs": 452
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "checkedAt": "2026-12-27T00:58:42.366Z",
+    "checks": [
+      {
+        "id": "website",
+        "label": "Public website",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 393
+      },
+      {
+        "id": "signin",
+        "label": "Sign-in page",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 373
+      },
+      {
+        "id": "help",
+        "label": "Help centre",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 406
+      },
+      {
+        "id": "security",
+        "label": "Security information",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 384
+      },
+      {
+        "id": "project-guard",
+        "label": "Signed-out project access check",
+        "ok": true,
+        "httpStatus": 401,
+        "durationMs": 453
       }
     ]
   }
