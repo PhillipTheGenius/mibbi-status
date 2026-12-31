@@ -1,47 +1,6 @@
 [
   {
     "version": 1,
-    "checkedAt": "2026-11-15T04:14:33.551Z",
-    "checks": [
-      {
-        "id": "website",
-        "label": "Public website",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 1863
-      },
-      {
-        "id": "signin",
-        "label": "Sign-in page",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 1986
-      },
-      {
-        "id": "help",
-        "label": "Help centre",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 974
-      },
-      {
-        "id": "security",
-        "label": "Security information",
-        "ok": true,
-        "httpStatus": 200,
-        "durationMs": 509
-      },
-      {
-        "id": "project-guard",
-        "label": "Signed-out project access check",
-        "ok": true,
-        "httpStatus": 401,
-        "durationMs": 1019
-      }
-    ]
-  },
-  {
-    "version": 1,
     "checkedAt": "2026-11-15T12:01:58.806Z",
     "checks": [
       {
@@ -5900,6 +5859,47 @@
         "ok": true,
         "httpStatus": 401,
         "durationMs": 440
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "checkedAt": "2026-12-31T17:25:24.879Z",
+    "checks": [
+      {
+        "id": "website",
+        "label": "Public website",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 357
+      },
+      {
+        "id": "signin",
+        "label": "Sign-in page",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 314
+      },
+      {
+        "id": "help",
+        "label": "Help centre",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 389
+      },
+      {
+        "id": "security",
+        "label": "Security information",
+        "ok": true,
+        "httpStatus": 200,
+        "durationMs": 386
+      },
+      {
+        "id": "project-guard",
+        "label": "Signed-out project access check",
+        "ok": true,
+        "httpStatus": 401,
+        "durationMs": 390
       }
     ]
   }
