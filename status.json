@@ -1,41 +1,41 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T03:20:20.534Z",
+  "checkedAt": "2027-01-01T11:36:29.478Z",
   "checks": [
     {
       "id": "website",
       "label": "Public website",
       "ok": true,
       "httpStatus": 200,
-      "durationMs": 436
+      "durationMs": 432
     },
     {
       "id": "signin",
       "label": "Sign-in page",
       "ok": true,
       "httpStatus": 200,
-      "durationMs": 379
+      "durationMs": 383
     },
     {
       "id": "help",
       "label": "Help centre",
       "ok": true,
       "httpStatus": 200,
-      "durationMs": 467
+      "durationMs": 409
     },
     {
       "id": "security",
       "label": "Security information",
       "ok": true,
       "httpStatus": 200,
-      "durationMs": 464
+      "durationMs": 404
     },
     {
       "id": "project-guard",
       "label": "Signed-out project access check",
       "ok": true,
       "httpStatus": 401,
-      "durationMs": 474
+      "durationMs": 429
     }
   ]
 }
